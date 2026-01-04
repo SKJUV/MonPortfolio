@@ -41,7 +41,7 @@ const TopBar = () => {
         <div className="top-bar" ref={menuRef}>
             <div className="left">
                 <div className="menu-item apple-icon">
-                    <Command size={16} />
+                    <img src="/js-logo.svg" alt="JS Logo" style={{ width: 22, height: 22, filter: 'drop-shadow(0 0 8px rgba(96, 165, 250, 0.4))' }} />
                 </div>
                 <div className="menu-item app-name">Portfolio</div>
 
